@@ -86,6 +86,7 @@ This step will be broken down into the following;
 **LogStash**
 
     sudo apt-get update && sudo apt-get install logstash
+    sudo systemctl enable logstash.service
 
 ## Step 3: Secure the Elastic Stack
 
