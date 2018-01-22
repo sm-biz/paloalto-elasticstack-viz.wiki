@@ -280,11 +280,17 @@ These are by no means a complete demonstration of what can be accomplished with 
 
 I'd encourage everyone who has read this far, to go further and look at the Elastic documentation for visualisations, so they can create their own. But, to get you started;
 
-Click 'Management > Saved Objects' and import the file 'visualisations-base.json', then 'dashboards-base.json'
+Click 'Management > Saved Objects' and import Saved Object files (in this order);
+* searches-base.json
+* visualisations-base.json
+* dashboards-base.json
 
-This will import 66 visualisations, each of which creates a single chart.graph based on a single index pattern & filter. When viewing each visualisation, you can set a time frame and additional filters on top of the built-in one.
+This will import 66 visualisations, each of which creates a single chart/graph based on a single index pattern & filter. 
+When viewing each visualisation, you can set a time frame and additional filters on top of the built-in one.
 
-Since a single visualisation might be pretty, but isn't too useful, we've also imported 9 pre-built dashboards (collections of related visualisations)
+Since a single visualisation might be pretty, but isn't too useful, we've also imported 9 pre-built dashboards (collections of related visualisations). These dashboards also include some Saved Searches, for raw log retrieval.
+
+You can click on a slice/bar/column in a dashboard to set a filter, which will apply to all objects on that dashboard. This helps you easily narrow down the culprit (user, IP, file, etc) for any logged event
 
 ## Step 8: Complete
 
